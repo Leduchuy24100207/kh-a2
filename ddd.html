@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>WD4E Final Project</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    line-height: 1.6;
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+header {
+    background: #1f3a5f;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background: #2f5d8a;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    display: block;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #1f3a5f;
+    border-radius: 6px;
+}
+
+main {
+    width: 85%;
+    margin: 30px auto;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+}
+
+img {
+    width: 100%;
+    border: 3px solid #ccc;
+    padding: 5px;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.gallery img:nth-child(1) { border-radius: 0; }
+.gallery img:nth-child(2) { border-radius: 10px; }
+.gallery img:nth-child(3) { border-radius: 20px; }
+.gallery img:nth-child(4) { border-radius: 30px; }
+.gallery img:nth-child(5) { border-radius: 50%; }
+
+section {
+    margin-bottom: 60px;
+}
+
+h2 {
+    margin: 20px 0;
+    color: #1f3a5f;
+}
+
+footer {
+    background: #1f3a5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+
+<header>
+    <h1>WD4E CSS Final Project</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#gallery">Thư viện ảnh</a></li>
+        <li><a href="#about">Giới thiệu</a></li>
+    </ul>
+</nav>
+
+<main id="main">
+
+<section id="home">
+    <h2>Trang chủ</h2>
+    <p>Đây là trang đầu tiên của website.</p>
+    <img src="https://picsum.photos/600/300?1" alt="ảnh trang chủ">
+</section>
+
+<section id="gallery">
+    <h2>Thư viện ảnh</h2>
+    <div class="gallery">
+        <img src="https://picsum.photos/300?2" alt="ảnh 1">
+        <img src="https://picsum.photos/300?3" alt="ảnh 2">
+        <img src="https://picsum.photos/300?4" alt="ảnh 3">
+        <img src="https://picsum.photos/300?5" alt="ảnh 4">
+        <img src="https://picsum.photos/300?6" alt="ảnh 5">
+    </div>
+</section>
+
+<section id="about">
+    <h2>Giới thiệu</h2>
+    <p>Website này được tạo để hoàn thành bài Final Project CSS.</p>
+    <img src="https://picsum.photos/600/300?7" alt="ảnh giới thiệu">
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 WD4E Project</p>
+</footer>
+
+</body>
+</html>
